@@ -6,4 +6,4 @@ In zijn algemeenheid doorloopt het inlees proces de volgende stappen:
 1. inlezen msca-struktuur.
 1. inlezen castor-struktuur: dit gebeurt m.b.v. frmGetData. In principe worden de knoppen van boven naar beneden afgewerkt.
 1. koppelen van castor velden aan msca velden, in combinatie met id-veld datum-bezoek-veld, indien van toepassing.
-
+1. controleren van de codelijsten voor wat betreft de gekoppelde velden: dit gebeurt m.b.v. frmCompare
