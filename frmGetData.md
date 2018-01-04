@@ -1,0 +1,1 @@
+Informatie over hoe dit scherm te gebruiken.
